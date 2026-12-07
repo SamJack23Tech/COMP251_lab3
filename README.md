@@ -78,3 +78,61 @@ Once you have completed both of the items above, you will need to submit the lin
 ## Lab Resources
 - [W3 Schools SQL tutorial](https://www.w3schools.com/sql/)
 - [Make a ReadMe file Web-based Editor](https://www.makeareadme.com/)
+
+1.	  
+<img width="975" height="583" alt="image" src="https://github.com/user-attachments/assets/fb29c34b-0bec-45ea-ac19-5606797646cc" />
+
+
+3.<img width="975" height="475" alt="image" src="https://github.com/user-attachments/assets/ee038d4d-6922-47ed-8d8f-203c0b1ea061" />
+
+ 
+4.<img width="975" height="302" alt="image" src="https://github.com/user-attachments/assets/d97b0bd0-2be2-410a-a285-e836661ed12f" />
+
+ 
+
+5.<img width="880" height="603" alt="image" src="https://github.com/user-attachments/assets/fc33fa44-5f5e-4622-9c83-7032b364e2c2" />
+
+
+6.<img width="347" height="172" alt="image" src="https://github.com/user-attachments/assets/558c6590-76c0-4d1d-9bc5-8bf0c2b4e619" />
+
+ 
+7.<img width="627" height="556" alt="image" src="https://github.com/user-attachments/assets/81d70c5a-05db-4d36-a086-8f1a008f93af" />
+
+ 
+8.
+ <img width="975" height="463" alt="image" src="https://github.com/user-attachments/assets/818ff050-b139-45e9-bc6b-10ef61147ea8" />
+
+
+9.<img width="655" height="338" alt="image" src="https://github.com/user-attachments/assets/3fe1e72e-c4ed-4614-bd04-f6414f4e3dda" />
+
+ 
+
+10. <img width="894" height="402" alt="image" src="https://github.com/user-attachments/assets/d68d1e4a-f17c-4b64-b6ce-703c9cfe384f" />
+
+
+11.<img width="263" height="273" alt="image" src="https://github.com/user-attachments/assets/5c3a19d6-3b3f-43c4-bb8a-8afdb7819da2" />
+
+ 
+12.<img width="781" height="217" alt="image" src="https://github.com/user-attachments/assets/8617ee59-c82a-4fa3-a2ae-040cefae214b" />
+
+
+
+13.<img width="619" height="317" alt="image" src="https://github.com/user-attachments/assets/9ff147c6-ae52-4f38-a67a-5282afbbdb26" />
+
+
+14.<img width="916" height="653" alt="image" src="https://github.com/user-attachments/assets/c84ba9ae-1294-4b07-8fd3-e6edacb2e8f7" />
+ 
+15.<img width="936" height="223" alt="image" src="https://github.com/user-attachments/assets/6c8fafcb-3be6-436b-a221-66354f66fb5b" />
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
